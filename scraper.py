@@ -49,7 +49,7 @@ def scrape_edit_requests():
 
     # Save all data
     if all_edit_requests:
-        output_file = 'all_edit_requests.json'
+        output_file = 'data/all_approved_edits.json'
         with open(output_file, 'w', encoding='utf-8') as f:
             json.dump({"editRequests": all_edit_requests}, f, indent=2)
         print(f"\nTotal {len(all_edit_requests)} requests saved to {output_file}")
