@@ -5,7 +5,7 @@ import time
 def scrape_edit_requests():
     base_url = "https://grokipedia.com/api/list-edit-requests"
     offset = 0
-    limit = 1000
+    limit = 200
     all_edit_requests = []
     
     while True:
